@@ -102,30 +102,21 @@ uint16_t get_flow_tap_term(uint16_t keycode, keyrecord_t* record, uint16_t prev_
 // Combos Definitions
 enum combos {
     CNTRL_ALT_SUPR_COMBO,
-    GRAVE_COMBO,
     APOSTROF_COMBO,
-    TAB_COMBO,
-    ESC_COMBO,
     ENTER_COMBO,
     SUPR_COMBO,
     DELETE_COMBO
 };
 
 const uint16_t PROGMEM cntrl_alt_supr_combo[] = {KC_Y, KC_U, KC_I, COMBO_END};
-const uint16_t PROGMEM grave_combo[]          = {KC_O, KC_P, COMBO_END};
 const uint16_t PROGMEM apostrof_combo[]       = {RCTL_T(KC_K), RALT_T(KC_L), COMBO_END};
-const uint16_t PROGMEM tab_combo[]            = {KC_W, KC_E, COMBO_END};
-const uint16_t PROGMEM esc_combo[]            = {LALT_T(KC_S), LCTL_T(KC_D), COMBO_END};
 const uint16_t PROGMEM enter_combo[]          = {RSFT_T(KC_J), RCTL_T(KC_K), COMBO_END};
-const uint16_t PROGMEM supr_combo[]           = {KC_I, KC_O, COMBO_END};
-const uint16_t PROGMEM delete_combo[]         = {KC_U, KC_I, COMBO_END};
+const uint16_t PROGMEM supr_combo[]           = {KC_COMM, KC_DOT, COMBO_END};
+const uint16_t PROGMEM delete_combo[]         = {KC_M, KC_COMM, COMBO_END};
 
 combo_t key_combos[COMBO_COUNT] = {
     [CNTRL_ALT_SUPR_COMBO] = COMBO(cntrl_alt_supr_combo, LALT(LCTL(KC_DEL))),
-    [GRAVE_COMBO]          = COMBO(grave_combo, KC_LBRC),
     [APOSTROF_COMBO]       = COMBO(apostrof_combo, KC_MINS),
-    [TAB_COMBO]            = COMBO(tab_combo, KC_TAB),
-    [ESC_COMBO]            = COMBO(esc_combo, KC_ESC),
     [ENTER_COMBO]          = COMBO(enter_combo, KC_ENT),
     [SUPR_COMBO]           = COMBO(supr_combo, KC_BSPC),
     [DELETE_COMBO]         = COMBO(delete_combo, KC_DEL)

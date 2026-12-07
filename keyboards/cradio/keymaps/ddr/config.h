@@ -21,7 +21,7 @@
 
 // Combos configuration
 #define COMBO_TERM 300
-#define COMBO_COUNT 9
+#define COMBO_COUNT 5
 #define COMBO_ALLOW_ACTION_KEYS
 
 // Enable mouse keys for mouse click bindings
